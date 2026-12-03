@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/0ky2cjo91o9-p.css","style"]
+:HL["/_next/static/chunks/27ajzi55yxomx.css","style"]
+:HL["/_next/static/media/caudex_latin_400-s.p.3gbl1l3q2fojh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caudex_latin_400_italic-s.p.1ihc26vl_276a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caudex_latin_700-s.p.21j7lyskgp6qd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caudex_latin_700_italic-s.p.370fhsonhk533.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/forum_latin_400-s.p.2hcl1-0_mkckx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/fraunces_latin_variable-s.p.32sris142tqlb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_latin_variable-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/martian_mono_latin_400_500-s.p.12ukhzf-lem3a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/syncopate_latin_700-s.p.3ub5ax-wtb0-8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(site)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"services","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"1-wTgwOlJMUYds1GIvdn9"}

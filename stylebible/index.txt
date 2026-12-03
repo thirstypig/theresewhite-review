@@ -1,0 +1,751 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[22016,["/_next/static/chunks/241gt2a_ml51-.js"],""]
+5:I[35743,["/_next/static/chunks/241gt2a_ml51-.js"],"Consent"]
+a:I[68027,["/_next/static/chunks/241gt2a_ml51-.js"],"default",1]
+:HL["/_next/static/chunks/0ky2cjo91o9-p.css","style"]
+:HL["/_next/static/media/fraunces_latin_variable-s.p.32sris142tqlb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_latin_variable-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/martian_mono_latin_400_500-s.p.12ukhzf-lem3a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"c":["","stylebible",""],"q":"","i":false,"f":[[["",{"children":["(landing)",{"children":["stylebible",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0ky2cjo91o9-p.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/241gt2a_ml51-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"fraunces_f7ab224f-module__IZNFNG__variable instrumentsans_76b1f9ec-module__LuLJdW__variable martianmono_92a5da6a-module__b4OdiW__variable h-full","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"tw-theme\");if(t===\"light\"||t===\"dark\"){document.documentElement.dataset.theme=t}}catch(e){}})();"}}],[["$","script",null,{"src":"/_review/config.js"}],["$","script",null,{"src":"/_review/model.js"}],["$","script",null,{"src":"/_review/gate.js"}],["$","script",null,{"src":"/_review/overlay.js","defer":true}],["$","script",null,{"src":"/_review/review-tab.js","defer":true}],["$","script",null,{"src":"/_review/approvals.js","defer":true}],["$","script",null,{"src":"/_review/proposals.js","defer":true}]]]}],["$","body",null,{"className":"flex min-h-full flex-col","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"flex flex-1 items-center bg-cream","children":["$","div",null,{"className":"mx-auto max-w-2xl px-6 py-28 sm:py-36","children":[["$","p",null,{"className":"label text-muted","children":"404"}],["$","h1",null,{"className":"display mt-4 text-4xl text-heading sm:text-5xl","children":"That page doesn’t exist"}],["$","p",null,{"className":"mt-6 text-lg leading-relaxed text-charcoal","children":"It may have moved, or the link may be wrong. The practice is still here."}],["$","div",null,{"className":"mt-10 flex flex-wrap items-center gap-x-8 gap-y-4","children":[["$","$L4",null,{"href":"/","className":"rounded-sm bg-btn px-6 py-3.5 text-base font-medium text-btn-fg transition-colors hover:bg-btn-hover","children":"Back to the homepage"}],["$","a",null,{"href":"tel:+13232914813","className":"text-base text-heading underline decoration-accent-line underline-offset-4 transition-colors hover:decoration-heading","children":"(323) 291-4813"}]]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfessionalService\",\"name\":\"L. Therese White\",\"description\":\"Employment mediation and workplace conflict coaching for organizations with a conflict internal processes can't resolve. 30+ years, 1,100+ mediations. Confidential assessment, no pitch.\",\"url\":\"https://white.pasadenaworks.com\",\"telephone\":\"(323) 291-4813\",\"email\":\"Therese@ThereseWhite.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"10736 Jefferson Blvd., #363\",\"addressLocality\":\"Culver City\",\"addressRegion\":\"CA\",\"postalCode\":\"90230\",\"addressCountry\":\"US\"},\"areaServed\":\"US\",\"knowsAbout\":[\"Employment mediation\",\"Workplace conflict resolution\",\"Conflict coaching\",\"Team facilitation\"]}"}}],["$","$L5",null,{}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","main",null,{"id":"main","className":"flex-1","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"flex flex-1 items-center bg-cream","children":["$","div",null,{"className":"mx-auto max-w-2xl px-6 py-28 sm:py-36","children":[["$","p",null,{"className":"label text-muted","children":"404"}],["$","h1",null,{"className":"display mt-4 text-4xl text-heading sm:text-5xl","children":"That page doesn’t exist"}],["$","p",null,{"className":"mt-6 text-lg leading-relaxed text-charcoal","children":"It may have moved, or the link may be wrong. The practice is still here."}],"$L6"]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],{"children":["$L7",{"children":["$L8",{},null,false,null]},null,false,null]},null,false,null]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"1-wTgwOlJMUYds1GIvdn9"}
+c:I[58451,["/_next/static/chunks/241gt2a_ml51-.js","/_next/static/chunks/2g6lhfvilng4i.js"],"AdminGate"]
+f:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+11:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+12:"$Sreact.suspense"
+6:["$","div",null,{"className":"mt-10 flex flex-wrap items-center gap-x-8 gap-y-4","children":[["$","$L4",null,{"href":"/","className":"rounded-sm bg-btn px-6 py-3.5 text-base font-medium text-btn-fg transition-colors hover:bg-btn-hover","children":"Back to the homepage"}],["$","a",null,{"href":"tel:+13232914813","className":"text-base text-heading underline decoration-accent-line underline-offset-4 transition-colors hover:decoration-heading","children":"(323) 291-4813"}]]}]
+7:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2g6lhfvilng4i.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"title":"Style bible","note":"Design notes and sample pages for the people working on this website. Enter the admin password to open them.","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]
+d:T18681,<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400&family=Forum&family=Syncopate:wght@700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<style>
+/* Layout: one 980px column like the Wix site itself, with full-width gray bands
+   between chapters. This page commits to one light look on purpose: it shows
+   the live site's colors, and a dark version would misrepresent them. */
+:root {
+  color-scheme: light;
+  /* The live site's own colors, used to build this page */
+  --charcoal: #414141;
+  --white: #ffffff;
+  --nav-blue: #0d63d1;
+  --button-blue: #2e92e5;
+  --band-blue: #3d9be9;
+  --electric: #1d2cf3;
+  --gray: #e8e6e6;
+  --cream: #f4efeb;
+  --sand: #d8c7bd;
+  --bar: #282626;
+  --red: #ed4545;
+  --dark-red: #8b0000;
+  --muted: #6b6866; /* page chrome only, not a site color */
+  --sug: #1a78c9;   /* marks our suggestions; also the suggested button blue */
+  --font-body: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --font-nav: "Forum", Georgia, serif;
+  --font-blog: "Caudex", Georgia, serif;
+  --font-button: "Syncopate", "Arial Black", Arial, sans-serif;
+  --rec-serif: "Source Serif 4", Georgia, serif;
+  --rec-sans: "Source Sans 3", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body { background: var(--white); color: var(--charcoal); font-family: var(--font-body); font-size: 16px; line-height: 1.5; }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--gray); }
+.band.cream { background: var(--cream); }
+section { padding-block: 56px; border-bottom: 1px solid var(--sand); }
+h1, h2, h3 { color: #000; text-wrap: balance; margin: 0; font-weight: 700; }
+/* The site's reset strips list markers; put them back where the guide uses them. */
+ul:not(.rules) { list-style: disc; }
+ol:not(.rules) { list-style: decimal; }
+h2 { font-size: 34px; line-height: 1.15; }
+h3 { font-size: 20px; margin-top: 8px; }
+p { margin: 0; max-width: 68ch; }
+.stack { display: grid; gap: 16px; }
+.stack-lg { display: grid; gap: 32px; }
+.stack > *, .stack-lg > * { min-width: 0; }
+.eyebrow { font-family: var(--font-nav); font-size: 19px; letter-spacing: 0.05em; color: var(--nav-blue); }
+.lede { font-size: 18px; line-height: 1.4; }
+.note { font-size: 14px; color: var(--muted); }
+code, .code { font-family: var(--mono); font-size: 0.85em; background: var(--cream); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--electric); outline-offset: 2px; }
+img { max-width: 100%; height: auto; display: block; }
+.shot { border: 1px solid var(--sand); background: var(--white); }
+figure { margin: 0; display: grid; gap: 6px; }
+figcaption { font-size: 13px; color: var(--muted); }
+
+/* Masthead uses the live header as its own model */
+.mast { background: var(--gray); border-bottom: 1px solid var(--sand); }
+.mast .wrap { padding-block: 40px 48px; display: grid; gap: 20px; }
+.mast-logo { width: 242px; border: 3px solid var(--electric); border-radius: 6px; box-shadow: 0 6px 14px rgba(0,0,0,.35); background: var(--white); }
+.mast h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.05; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a { font-family: var(--font-nav); font-size: 17px; letter-spacing: 0.05em; text-decoration: none; background: var(--nav-blue); color: var(--white); border: 1px solid var(--white); padding: 6px 14px; transition: background-color .08s, color .08s; }
+.toc a:hover { background: var(--white); color: var(--nav-blue); border-color: var(--nav-blue); }
+
+/* Rules of use */
+.rules { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; counter-reset: r; }
+.rules li { counter-increment: r; display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: baseline; }
+.rules li::before { content: "#" counter(r); font-weight: 700; color: var(--bar); letter-spacing: 1px; }
+
+/* Decisions */
+.decisions { display: grid; gap: 12px; }
+.decision { background: var(--white); border: 1px solid var(--sand); padding: 16px 18px; display: grid; gap: 6px; }
+.decision strong { color: #000; }
+.rec { font-size: 14px; }
+.rec b { color: var(--nav-blue); }
+
+/* Swatches */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.sw { border: 1px solid var(--sand); background: var(--white); display: grid; grid-template-rows: 84px auto; }
+.sw .chip { border-bottom: 1px solid var(--sand); }
+.sw .meta { padding: 10px 12px; display: grid; gap: 2px; font-size: 13px; min-width: 0; }
+.sw .hex { font-family: var(--mono); font-size: 14px; font-weight: 700; color: #000; }
+
+/* Type specimens */
+.specimens { display: grid; gap: 0; border-top: 1px solid var(--sand); }
+.spec { display: grid; grid-template-columns: 190px 1fr 210px; gap: 20px; padding-block: 18px; border-bottom: 1px solid var(--sand); align-items: baseline; }
+.spec.head { padding-block: 10px; font-size: 13px; font-weight: 700; color: #000; text-transform: uppercase; letter-spacing: .06em; }
+.spec .sug, .sugtxt { font-size: 13px; color: var(--sug); display: grid; gap: 2px; }
+.spec .sug b, .sugtxt b { font-size: 14px; }
+
+/* Color rows: live color, what it does, our suggestion */
+.crows { display: grid; border-top: 1px solid var(--sand); }
+.crow { display: grid; grid-template-columns: 170px 1fr 230px; gap: 20px; padding-block: 12px; border-bottom: 1px solid var(--sand); align-items: center; }
+.crow.head { padding-block: 8px; font-size: 13px; font-weight: 700; color: #000; text-transform: uppercase; letter-spacing: .06em; }
+.crow > * { min-width: 0; }
+.cchip { display: flex; gap: 10px; align-items: center; }
+.cchip .c { width: 44px; height: 44px; flex: none; border: 1px solid var(--sand); }
+.cchip .hex { font-family: var(--mono); font-size: 14px; font-weight: 700; color: #000; }
+.cchip .why { font-size: 13px; color: var(--sug); }
+.cchip.keep .hex { font-family: var(--font-body); color: var(--muted); font-weight: 400; }
+.cuse { font-size: 14px; display: grid; gap: 2px; }
+.cuse .ratio { font-size: 13px; color: var(--muted); }
+.cuse .ratio.fail { color: #b3261e; }
+
+/* Side by side */
+.cmp { display: grid; gap: 28px; }
+.cmp-row { display: grid; gap: 10px; }
+.cmp-pair { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px; }
+.cmp-pair > * { min-width: 0; }
+.pane { border: 1px solid var(--sand); display: grid; grid-template-rows: auto 1fr; grid-template-columns: minmax(0,1fr); background: var(--white); }
+.pane .stage > * { max-width: 100%; }
+.pane .tag { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: 6px 12px; background: var(--gray); color: #000; }
+.pane.sug .tag { background: var(--sug); color: var(--white); }
+.pane .stage { padding: 22px; display: grid; gap: 10px; align-content: center; justify-items: center; }
+.pill.sugg { background: #1a78c9; }
+.pill.sugg:hover { background: #d32f2f; }
+.spec .lbl { font-size: 13px; color: var(--muted); display: grid; gap: 2px; }
+.spec .lbl b { color: #000; font-size: 14px; }
+.spec .sample { min-width: 0; overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; border: 1px solid var(--sand); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; min-width: 640px; background: var(--white); }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--gray); vertical-align: top; }
+th { background: var(--gray); color: #000; font-weight: 700; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Recreated components */
+.demo { background: var(--gray); padding: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: center; }
+.pill { font-family: var(--font-button); font-weight: 700; font-size: 13px; letter-spacing: 0.08em; color: var(--white); background: var(--button-blue); border: 0; border-radius: 100px; width: 341px; max-width: 100%; height: 51px; cursor: pointer; transition: background-color .4s; }
+.pill:hover { background: var(--red); }
+.pill.mobile { width: 198px; height: 39px; border-radius: 7px; background: var(--band-blue); font-size: 10px; }
+.navdemo { display: flex; flex-wrap: wrap; gap: 8px; outline: 1px dashed var(--sand); outline-offset: 2px; border-radius: 4px; }
+.navdemo a { font-family: var(--font-nav); font-size: 19px; letter-spacing: 0.95px; text-decoration: none; height: 43px; display: inline-flex; align-items: center; padding: 0 22px; background: var(--nav-blue); color: var(--white); border: 1px solid var(--white); transition: background-color .08s, color .08s; }
+.navdemo a:hover, .navdemo a[aria-current="page"] { background: var(--white); color: var(--nav-blue); border-color: var(--nav-blue); }
+.divider { width: 250px; max-width: 100%; height: 3px; background: var(--bar); margin: 0 auto; }
+.two { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 24px; }
+.two > * { min-width: 0; }
+.footdemo { background: var(--gray); padding: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 15px; line-height: 18px; }
+.footdemo div { display: grid; gap: 0; }
+.footdemo .right { text-align: right; }
+.card3 { background: var(--white); border: 1px solid #0c4426; box-shadow: -0.52px 9.99px 50px -26px #22495a; padding: 24px; max-width: 325px; display: grid; gap: 10px; }
+.card3 h4 { margin: 0; font-size: 20px; line-height: 28px; letter-spacing: .6px; color: #000; }
+.card3 p { font-size: 16px; line-height: 22.4px; }
+.framed { border: 4px solid var(--electric); box-shadow: 0 4px 12px rgba(0,0,0,.35); }
+
+/* Page gallery */
+.pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+.page-card { border: 1px solid var(--sand); background: var(--white); display: grid; grid-template-rows: auto 1fr; }
+.page-card .thumb { height: 300px; overflow: hidden; border-bottom: 1px solid var(--sand); background: var(--gray); }
+.page-card .thumb img { width: 100%; }
+.page-card .body { padding: 14px 16px; display: grid; gap: 8px; align-content: start; font-size: 14px; }
+.page-card h3 { margin: 0; font-size: 18px; }
+.page-card ol { margin: 0; padding-left: 20px; display: grid; gap: 3px; }
+
+/* Voice */
+.quotes { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.quotes blockquote { margin: 0; background: var(--white); border-left: 3px solid var(--bar); padding: 12px 16px; font-weight: 700; font-size: 17px; line-height: 1.35; color: #000; }
+
+.diff { display: grid; gap: 0; border-top: 1px solid var(--sand); }
+.diff > div { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-block: 12px; border-bottom: 1px solid var(--sand); font-size: 15px; }
+.diff > div > * { min-width: 0; }
+.diff .hd { font-weight: 700; color: #000; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+
+@media (max-width: 640px) {
+  .spec.spec3 { grid-template-columns: minmax(0,1fr); }
+  .spec, .two, .diff > div, .crow, .cmp-pair { grid-template-columns: minmax(0,1fr); gap: 8px; }
+  .spec.head, .crow.head { display: none; }
+  .demo { padding: 20px 12px; }
+  .footdemo .right { text-align: left; }
+  section { padding-block: 40px; }
+  h2 { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Recommended system */
+.rec-btn { font-family: var(--rec-sans); font-weight: 600; font-size: 17px; color: #fff; background: #1a78c9; border: 2px solid #1a78c9; border-radius: 100px; height: 52px; padding: 0 28px; cursor: pointer; transition: background-color .2s, border-color .2s; }
+.rec-btn:hover { background: #145e9e; border-color: #145e9e; }
+.rec-btn.ghost { background: transparent; color: #1a78c9; }
+.rec-btn.ghost:hover { background: #eaf3fb; color: #145e9e; }
+.rec-btn.small { height: 44px; font-size: 15px; padding: 0 20px; }
+.rec-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; background: #f4efeb; padding: 14px 20px; border-bottom: 1px solid #e3dad3; font-family: var(--rec-sans); }
+.rec-header img { width: 161px; }
+.rec-header nav { display: flex; flex-wrap: wrap; gap: 22px; }
+.rec-header nav a { color: #2b2b2b; text-decoration: none; font-size: 16px; padding-block: 4px; border-bottom: 2px solid transparent; }
+.rec-header nav a:hover, .rec-header nav a[aria-current="page"] { border-bottom-color: #1a78c9; }
+
+/* Rendered examples and reasons */
+.tile { width: 170px; max-width: 100%; min-height: 60px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px 10px; border: 1px solid var(--sand); font-family: var(--font-body); font-weight: 700; font-size: 15px; line-height: 1.2; }
+.cell { display: grid; gap: 6px; align-content: start; min-width: 0; }
+.cell .hex, .crow .hex { font-family: var(--mono); font-size: 13px; font-weight: 700; color: #000; }
+.why { font-size: 13.5px; line-height: 1.45; color: var(--sug); }
+.keep-note { font-size: 14px; color: var(--muted); }
+.spec.spec3 { grid-template-columns: 150px minmax(0,1fr) minmax(0,1fr); align-items: start; }
+.specline { font-size: 13px; color: var(--muted); }
+.sugline { color: var(--sug); font-weight: 700; }
+.strip { display: flex; gap: 2px; margin-bottom: 6px; }
+.strip span { width: 26px; height: 22px; border: 1px solid var(--sand); flex: none; }
+.bgtable td span { display: block; }
+.why-list { padding-left: 20px; margin: 0; }
+.why-list li { max-width: 75ch; }
+</style>
+
+<header class="mast">
+  <div class="wrap">
+    <img class="mast-logo" src="/stylebible/img/logo.png" width="242" height="94" alt="L. Therese White, Employment Mediator, Workplace Conflict Coach">
+    <div class="eyebrow">theresewhite.com</div>
+    <h1>Therese White Style Bible</h1>
+    <p class="lede">This is how the live Wix site at www.theresewhite.com actually looks. Every value here was measured from the rendered pages on October 16, 2026, not copied from Wix's theme settings, because the theme settings turned out not to describe what visitors see. Values marked <em>estimated</em> were read off a screenshot.</p>
+    <nav class="toc" aria-label="Chapters">
+      <a href="#decisions">Decisions</a><a href="#red-team">Red team</a><a href="#recommended">Recommended</a><a href="#color">Color</a><a href="#backgrounds">Backgrounds</a><a href="#type">Type</a><a href="#buttons">Buttons</a><a href="#header">Header</a><a href="#footer">Footer</a><a href="#layout">Layout</a><a href="#images">Images</a><a href="#pages">Pages</a><a href="#voice">Voice</a><a href="#rebuild">Rebuild gaps</a><a href="#side-by-side">Side by side</a>
+    </nav>
+  </div>
+</header>
+
+<div>
+<section><div class="wrap stack">
+  <h2>How to use this</h2>
+  <ol class="rules">
+    <li><span>The goal is a rebuild that a visitor cannot tell apart from the Wix site. When this guide and the rebuild disagree, the guide wins, unless a decision below says otherwise.</span></li>
+    <li><span>Keep the Wix web addresses, including the odd ones such as <code>/services-3</code> for the FAQ and <code>/team-1-1</code> for Endorsements. Old links and Google rankings then keep working with no redirects.</span></li>
+    <li><span>Copy the look, not the defects. A few things on the live site are broken, and they are listed under Decisions so nobody copies them by accident.</span></li>
+    <li><span>Mobile is the one place where "exact" is not possible. Wix shows phones a fixed 320-pixel-wide layout and magnifies it. The rebuild should reproduce the mobile look with a layout that genuinely fits the phone.</span></li>
+    <li><span>Blue text marked <b style="color:var(--sug)">Suggested</b> is optional. These are improvements to readability and consistency that we can offer Therese. The rebuild matches Wix unless a suggestion is adopted.</span></li>
+  </ol>
+</div></section>
+
+<div class="band cream"><section id="decisions"><div class="wrap stack">
+  <div class="eyebrow">Decided October 17, 2026</div>
+  <h2>Seven rulings on what "exact" means</h2>
+  <p>James ruled on each of these. They override the rest of this guide where the two disagree.</p>
+  <div class="decisions">
+    <div class="decision"><strong>1. Heading colors change from page to page. Copy them exactly.</strong><p>Black on Home, dark red on About and Case Studies, periwinkle on Endorsements, navy on FAQ. The goal is that each rebuilt page matches its Wix page.</p></div>
+    <div class="decision"><strong>2. Replace the button font with a free lookalike.</strong><p>Button labels on Wix use Lulo Clean, which Wix licenses for its own sites only. The rebuild uses Syncopate Bold, a free Google font with the same wide capitals. Every button in this guide is set in it.</p></div>
+    <div class="decision"><strong>3. Fix the About page overlap.</strong><p>On a wide screen, the dog photo covers half of the words "About Therese" and part of the award image. The rebuild keeps the same pieces but lays them out so nothing overlaps.</p></div>
+    <div class="decision"><strong>4. Contact leads with Calendly, as on Wix.</strong><p>The rebuild's emailed contact form comes off the Contact page unless Therese asks for a second way in. The calculator's email step still uses Web3Forms and is not affected.</p></div>
+    <div class="decision"><strong>5. Buttons turn red when you point at them.</strong><p>Every blue pill fades to red (<code>#ED4545</code>) over 0.4 seconds, as on Wix. The rebuild currently turns them darker blue and will be changed.</p></div>
+    <div class="decision"><strong>6. Remove the Privacy Policy drafting notes.</strong><p>The live Wix policy still reads "list whatever is actually running" and "(e.g. Kit, formerly ConvertKit)". The rebuild's privacy text has none of these. The live Wix page needs the same fix in the Wix editor.</p></div>
+    <div class="decision"><strong>7. Raise phone text to at least 15 pixels.</strong><p>The homepage bullets are 10px in Wix's 320-pixel phone layout, about 12px on a real phone. The rebuild keeps the phone layout but sets no reading text below 15px.</p></div>
+  </div>
+</div></section></div>
+
+<section id="build-answers"><div class="wrap stack">
+  <div class="eyebrow">Decided October 18, 2026</div>
+  <h2>How the first build proceeds</h2>
+  <ol class="rules">
+    <li><span><b>Look:</b> the first build is as close to the current Wix site as possible. It follows the "Wix today" chapters of this guide. The Recommended system below is the pitch for a second phase.</span></li>
+    <li><span><b>Web addresses:</b> switch to the Wix addresses (<code>/about-therese</code>, <code>/services-3</code> and the rest). This is low priority until Therese and Bill agree to the move.</span></li>
+    <li><span><b>Missing pages:</b> rebuild Case Studies and its three follow-on pages, Accessibility and Cookie Preferences.</span></li>
+    <li><span><b>Contact:</b> lead with Calendly, as on Wix.</span></li>
+    <li><span><b>Pages outside the menu</b> (newsletter archive, Triple Take Tuesday issues, /challenges, /book-online and the rest): rebuild them to match the current site.</span></li>
+    <li><span><b>Services and Process:</b> take them out of the menu but keep the pages for later use.</span></li>
+  </ol>
+</div></section>
+
+<div class="band"><section id="red-team"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Red team</div><h2>What a senior designer would challenge</h2>
+  <p>The visitor is an HR leader or general counsel with a live, painful conflict. The site has one job: make that person confident enough to book a confidential assessment. Each finding below is judged against that job. Findings tagged <b>[Measured]</b> come from this guide's own data. Findings tagged <b>[Judgment]</b> are design opinion based on common practice for professional-services sites, not tested on her visitors.</p></div>
+  <div class="decisions">
+    <div class="decision"><strong>1. "Click Here" tells the visitor nothing. [Judgment]</strong><p>Every main button says "Click Here," in wide all-capital letters. A button that names its outcome, such as "Book a confidential assessment," tells the visitor exactly what they are agreeing to. That lowers the hesitation right at the moment of decision. Screen readers also announce "Click Here" with no context, which is an accessibility failure.</p><p class="rec"><b>Recommend:</b> specific labels in sentence case: "Book a confidential assessment" and "See what this conflict costs."</p></div>
+    <div class="decision"><strong>2. Twenty-two colors and seven blues read as unplanned. [Measured]</strong><p>Heading colors change on every page: black, dark red, periwinkle, navy. A visitor does not count colors, but they do sense when a site is inconsistent. Consistency is a large part of what makes a professional look established.</p><p class="rec"><b>Recommend:</b> six colors in total, one brand blue, and one heading color everywhere.</p></div>
+    <div class="decision"><strong>3. Red means alarm, and the site uses it for its main button. [Measured + Judgment]</strong><p>Every button turns red when pointed at, and red also sets headings on two pages. She sells calm resolution of conflict. Red is the right color for exactly one message on this site: what the conflict is costing.</p><p class="rec"><b>Recommend:</b> buttons darken to a deeper blue on hover. Reserve red for the cost-of-conflict message.</p></div>
+    <div class="decision"><strong>4. About ninety text styles in five typefaces. [Measured]</strong><p>Arial, Forum, Caudex, Lulo Clean and three one-off faces. Each page invents its own sizes. The result is busy, and the blog sets long posts in Forum, a display face that tires the eye over many paragraphs.</p><p class="rec"><b>Recommend:</b> two typefaces and six sizes, used everywhere.</p></div>
+    <div class="decision"><strong>5. The phone version is a shrunken desktop. [Measured]</strong><p>Wix shows phones a fixed 320-pixel layout, magnified, with homepage text around 12px. Many first visits, especially from ads, happen on a phone. A visitor who has to pinch to read will usually leave rather than book.</p><p class="rec"><b>Recommend:</b> a layout designed for the phone first, with reading text never below 16px and a booking button always within reach.</p></div>
+    <div class="decision"><strong>6. Her strongest proof is halfway down the page. [Measured + Judgment]</strong><p>"30+ years," "1,100+ mediations," and the EEOC, AAA and Los Angeles County panel logos are what make a stranger trust her. On the homepage the logos sit below the fold, after the video band.</p><p class="rec"><b>Recommend:</b> put the numbers and a strip of panel logos directly under the opening headline.</p></div>
+    <div class="decision"><strong>7. The AI avatar video may undercut trust. [Judgment]</strong><p>She sells human judgment in emotional situations. Leading with an AI version of herself, even with the honest "FULL DISCLOSURE" line, asks the visitor to trust a stand-in. This is the single most subjective finding here, and it is Therese's call.</p><p class="rec"><b>Recommend:</b> a short, plain phone-camera video of the real Therese, or a strong photo and a quotation, if she is open to it.</p></div>
+    <div class="decision"><strong>8. Six filled blue tabs is an older menu pattern. [Judgment]</strong><p>Each menu item is a heavy blue box, so all six compete with the actual call to action. Current practice for service businesses is quiet text links plus one prominent booking button in the header.</p><p class="rec"><b>Recommend:</b> text links, with the current page underlined, and a "Book an assessment" button at the right end of the header.</p></div>
+    <div class="decision"><strong>9. Five color pairings fail the accessibility standard. [Measured]</strong><p>These include the main button label, the white headings on the blue band and the blog hashtags. Small-business websites are a common target of accessibility lawsuits in California, and hard-to-read text also quietly costs trust.</p><p class="rec"><b>Recommend:</b> every text color passes at least 4.5 to 1, or 3 to 1 for large headings.</p></div>
+    <div class="decision"><strong>10. What already works, and should stay. [Judgment]</strong><p>Her voice is distinctive and confident, and nothing in the redesign should sand it down. The public "basic pricing starts at $5,000" is unusual candor that filters out poor-fit leads. "No pitch, no pressure," a direct phone line, and the cost calculator are all strong. The pill-shaped button and the warm gray and cream backgrounds are recognizably hers and can carry forward. Therese removed the price from the homepage in November 2026, so whether it returns is her call.</p></div>
+  </div>
+</div></section></div>
+
+<section id="recommended"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Recommended system</div><h2>Six colors, six sizes, one button</h2>
+  <p>The proven approach for professional-services sites that need to earn trust quickly is restraint. That means one accent color, generous white space, a serif for headlines, a plain sans-serif for reading, real photographs of the person, proof near the top, and one call to action repeated throughout. [Judgment] The system below applies that to Therese's existing colors so the site still looks like hers. Every choice comes with its reason.</p>
+  <p class="note"><b>Second edition, November 20, 2026.</b> James asked for a more modern, more consistent version of the homepage sample. The colors and typefaces are unchanged. What changed: larger headings, one 16-pixel corner on every card and photo, one soft shadow, more space between sections, and a white header that stays on screen. The sample at <a href="/stylebible/home/">/stylebible/home/</a> uses exactly these values and nothing else.</p></div>
+
+  <h3>Six colors</h3>
+  <div class="crows">
+    <div class="crow head"><span>Color, in use</span><span>Job</span><span>Why</span></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#2b2b2b;color:#ffffff;">Headline</div><span class="hex">#2B2B2B</span></div></div><div class="cuse"><span><b>Text.</b> Every heading and all reading text.</span><span class="ratio">Replaces #000000, #414141, #8B0000, #566FB8, #3E569E</span></div><div class="cell"><span class="why">One text color instead of black, charcoal, dark red, periwinkle and navy. Headings stand out by size and weight, not by a different color on each page, so every page reads as one site. 14.2 to 1 on white.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#1a78c9;color:#ffffff;">Book an assessment</div><span class="hex">#1A78C9</span></div></div><div class="cuse"><span><b>Brand blue.</b> Buttons, links, the current-page underline. Hover is a deeper shade, #145E9E.</span><span class="ratio">Replaces #0D63D1, #2E92E5, #3D9BE9, #1D2CF3, #4BBFF0, #4EC0F1</span></div><div class="cell"><span class="why">One blue means a visitor learns in a second that blue is what you click. Wix uses six blues, so blue stops meaning anything. 4.6 to 1 with white.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#12355b;color:#ffffff;">1,100+ mediations</div><span class="hex">#12355B</span></div></div><div class="cuse"><span><b>Deep navy.</b> The one dark band color: the quote and video, the three reasons, and the closing call to action. Also the color of the proof figures.</span><span class="ratio">Replaces #000000 bands and #282626</span></div><div class="cell"><span class="why">Pure black bands feel heavy and abrupt; a navy taken from her blue feels serious but calm, which is her promise. 12.5 to 1 with white.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#f4efeb;color:#2b2b2b;">Section</div><span class="hex">#F4EFEB</span></div></div><div class="cuse"><span><b>Cream.</b> The one alternate background, and the calculator card. Darkened slightly (#E3DAD3) for thin borders.</span><span class="ratio">Replaces #E8E6E6, #C7C7C7, #FAFAFA</span></div><div class="cell"><span class="why">Alternating white and one warm neutral is enough to separate sections. Wix uses four grays and creams that most visitors cannot tell apart.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#ffffff;color:#2b2b2b;">Page</div><span class="hex">#FFFFFF</span></div></div><div class="cuse"><span><b>White.</b> The main page background.</span><span class="ratio">Unchanged</span></div><div class="cell"><span class="why">Plenty of white space is what makes a page feel calm and expensive rather than crowded.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#c62828;color:#ffffff;">What it's costing you</div><span class="hex">#C62828</span></div></div><div class="cuse"><span><b>Cost red.</b> The cost-of-conflict message and urgent notes only. Never buttons.</span><span class="ratio">Replaces #ED4545 and #8B0000</span></div><div class="cell"><span class="why">Red signals alarm. Kept to one message, it makes that message impossible to miss. Spread across buttons and headings, it makes a calm practice look frantic. 5.6 to 1 on white.</span></div></div>
+  </div>
+
+  <h3>Two typefaces, six sizes</h3>
+  <p>Headlines use <b>Source Serif 4</b> and everything else uses <b>Source Sans 3</b>. They are free Google fonts designed as a matched pair.</p>
+  <p class="why">Why: Wix uses Arial, Forum, Caudex, Lulo Clean and three one-off faces. Two faces that were drawn to work together look deliberate. Five unrelated ones look assembled. Free Google fonts also cost nothing and never need a license.</p>
+  <div class="specimens">
+    <div class="spec spec3 head"><span>Role</span><span>Sample and setting</span><span>Why</span></div>
+    <div class="spec spec3"><div class="lbl"><b>Display</b></div><div class="cell"><div class="sample" style="font-family:var(--rec-serif);font-weight:600;color:#2b2b2b;font-size:56px;line-height:1.08;letter-spacing:-0.015em">When two people you can't afford to lose can't work together.</div><span class="specline">Homepage headline only. 56px desktop, 38px phone. Serif semibold, line height 1.08, letters drawn slightly closer together.</span></div><div class="cell"><span class="why">One very large size, used once, tells the visitor where to start. A serif here signals experience and judgment, which is what she sells.</span></div></div>
+    <div class="spec spec3"><div class="lbl"><b>Page title</b></div><div class="cell"><div class="sample" style="font-family:var(--rec-serif);font-weight:600;color:#2b2b2b;font-size:40px;line-height:1.15">Endorsements</div><span class="specline">40px desktop, 30px phone. Serif semibold, line height 1.15. Also the pull quote and the cost headline on the homepage, which sits in white on the navy half of the calculator card, its last words in a lightened red (#FFB4A8, about 7 to 1 on navy) that keeps Wix's red cue.</span></div><div class="cell"><span class="why">Replaces roughly a dozen Wix heading sizes between 35px and 61px. Every page title is the same size, so moving between pages feels steady.</span></div></div>
+    <div class="spec spec3"><div class="lbl"><b>Section title</b></div><div class="cell"><div class="sample" style="font-family:var(--rec-serif);font-weight:600;color:#2b2b2b;font-size:34px;line-height:1.2">My Working Peace Blueprint</div><span class="specline">34px desktop, 27px phone. Serif semibold, line height 1.2. Also the proof figures and step numbers.</span></div><div class="cell"><span class="why">Clearly smaller than a page title and clearly larger than body text, so the outline of a page is visible at a glance.</span></div></div>
+    <div class="spec spec3"><div class="lbl"><b>Small heading</b></div><div class="cell"><div class="sample" style="font-family:var(--rec-sans);color:#2b2b2b;font-size:21px;line-height:1.3;font-weight:700">I'm not an attorney. And that's a good thing.</div><span class="specline">21px desktop, 19px phone. Sans bold, line height 1.3. The same size, in regular weight, sets the one-sentence lead under the homepage headline.</span></div><div class="cell"><span class="why">Cards, steps and FAQ questions. Switching to the sans face at this level keeps the serif special.</span></div></div>
+    <div class="spec spec3"><div class="lbl"><b>Body</b></div><div class="cell"><div class="sample" style="font-family:var(--rec-sans);color:#2b2b2b;font-size:18px;line-height:1.6;color:#2b2b2b">I enable the conversations that resolve those conflicts. Then I stay until they hold.</div><span class="specline">18px desktop, 17px phone. Sans regular, line height 1.6, about 70 characters per line at most.</span></div><div class="cell"><span class="why">All reading text, including the blog and the line under a headline. One body size replaces the separate 12, 14, 16, 18, 20 and 22px sizes on Wix. Eighteen pixels is comfortable for the older, senior readers she is selling to.</span></div></div>
+    <div class="spec spec3"><div class="lbl"><b>Small print</b></div><div class="cell"><div class="sample" style="font-family:var(--rec-sans);color:#2b2b2b;font-size:15px;line-height:1.5">For planning purposes only. Not legal or financial advice.</div><span class="specline">15px everywhere. Sans regular, line height 1.5. In bold blue with a short rule before it, it is also the label above a headline.</span></div><div class="cell"><span class="why">Captions, the footer and fine print. Nothing on the site is smaller than this, so nothing important is ever hard to read.</span></div></div>
+  </div>
+
+  <h3>One button, one link style</h3>
+  <div class="demo" style="background:var(--white);border:1px solid var(--sand)">
+    <button class="rec-btn" type="button" id="rec-btn-1">Book a confidential assessment</button>
+    <button class="rec-btn ghost" type="button" id="rec-btn-2">See what this conflict costs</button>
+  </div>
+  <p>The main button keeps her pill shape. It is brand blue with a white sentence-case label in Source Sans 3 semibold, 17px, 52px tall, and it darkens on hover. The outline version is used only for the calculator. Links are brand blue and underlined; on cream, they use the deeper #145E9E so they stay readable.</p>
+  <ul class="stack why-list">
+    <li><b>Why a specific label:</b> "Book a confidential assessment" tells the visitor exactly what they are agreeing to, so it takes less nerve to click than "Click Here." It also fixes an accessibility failure: screen readers announce "Click Here" with no context.</li>
+    <li><b>Why sentence case:</b> wide all-capital text reads as shouting and is slower to read. Sentence case reads like a person speaking, which matches her voice.</li>
+    <li><b>Why one style:</b> when every main button looks identical, a visitor never has to work out what is clickable or which button matters.</li>
+    <li><b>Why the pill stays:</b> it is already recognizably hers, and rounded buttons are still current practice.</li>
+  </ul>
+
+  <h3>Header</h3>
+  <div class="rec-header">
+    <img src="/stylebible/img/logo.png" width="161" height="63" alt="L. Therese White logo">
+    <nav aria-label="Recommended menu"><a href="#recommended" aria-current="page">About</a><a href="#recommended">Case Studies</a><a href="#recommended">Endorsements</a><a href="#recommended">FAQ</a><a href="#recommended">Blog</a></nav>
+    <button class="rec-btn small" type="button" id="rec-btn-head">Book an assessment</button>
+  </div>
+  <p>The logo appears without the frame and shadow, the menu is quiet text with the current page underlined, and one booking button sits at the right. "Contact" folds into that button.</p>
+  <ul class="stack why-list">
+    <li><b>Why quiet links:</b> six solid blue boxes all shout equally, so none of them stands out, including the one that matters. With quiet links, the booking button is the only loud thing in the header.</li>
+    <li><b>Why the button is always visible:</b> a visitor who is persuaded halfway down a page can act right then, without scrolling back to find a "Click Here."</li>
+    <li><b>Why no frame on the logo:</b> the thick electric-blue frame and drop shadow date the page. The logo itself is strong enough alone.</li>
+    <li><b>Why it stays on screen while scrolling:</b> the header is white and slightly see-through, 72 pixels tall, with a thin border underneath. It costs little room and keeps the button in reach.</li>
+    <li><b>On phones:</b> the logo and the button share the top row, and the four menu links fit on one row below them. If the menu grows past what fits, the links fold behind a menu icon, but the button stays on screen.</li>
+  </ul>
+
+  <h3>Spacing and shape</h3>
+  <ul class="stack why-list">
+    <li><b>Every gap is a multiple of 8 pixels; sections get 112px above and below on desktop, 72px on phones.</b> Why: consistent spacing is the main thing visitors read as "professionally made," even when they cannot say why. Wix positions every element by hand, so no two gaps match.</li>
+    <li><b>Content up to 1,200px wide; reading text held to about 680px.</b> Why: lines longer than about 70 characters make readers lose their place at the end of each line.</li>
+    <li><b>One corner: 16px on every card, photo and video. Buttons stay pills.</b> Why: one shape, repeated, is the quickest way for a page to look designed rather than assembled. Sixteen pixels reads as current; the old 8px reads as cautious.</li>
+    <li><b>One shadow, soft and navy-tinted, used only on white cards that sit on cream and on the guide cover.</b> Cards on navy use no shadow; the calculator card on white keeps it to read as one object. The panel logos sit in a single quiet row in grey, with no tiles, and turn to full color on hover, so the proof reassures without competing with the reasons above it. Why: a single, light shadow lifts a card without decorating it. Heavy or mixed shadows compete with the content.</li>
+    <li><b>Icons: thin line drawings in a round, lightly tinted blue chip.</b> Why: one icon style keeps the cards consistent; Wix mixes filled clip-art circles.</li>
+    <li><b>Photos: real and recent, 16px corners, no frames. The homepage portrait stands in front of a navy panel.</b> Why: in a business sold on personal trust, the photo of the person is the most persuasive image on the page. It should look like her today.</li>
+  </ul>
+
+  <h3>Homepage order, built around the decision to book</h3>
+  <ol class="stack why-list">
+    <li><b>Headline, one-line promise, booking button, portrait.</b> Why: most visitors decide within seconds whether a page is for them. Who she is and what to do next must be in the first screen.</li>
+    <li><b>Proof strip: 30+ years · 1,100+ mediations · EEOC, AAA, Los Angeles County and the other panel logos.</b> Why: a stranger's first question is "why should I trust her?" Her answer is these facts, so they belong right after the headline, not halfway down.</li>
+    <li><b>"Sound familiar?": the three conflict situations she already writes about.</b> Why: a visitor who recognizes their own situation keeps reading.</li>
+    <li><b>How it works: the four Blueprint steps, starting with the free assessment.</b> Why: an unknown process feels risky. Four clear steps make the first one feel small.</li>
+    <li><b>One endorsement, with a name and photo.</b> Why: someone else saying it is more convincing than her saying it. One strong quotation beats four that are skimmed.</li>
+    <li><b>The calculator on the navy band: "What is this conflict costing you?"</b> Why: turning a vague problem into a dollar figure is what turns "someday" into "now."</li>
+    <li><b>Why her: "not an attorney," "1,100 mediations, mostly hard ones," "more than a one-trick pony."</b> Why: by this point the visitor is comparing her with alternatives, so this is where differences matter.</li>
+    <li><b>Pricing candor and three short FAQs, ending with the booking button.</b> Why: "basic pricing starts at $5,000" removes the last unknown, and answering the top doubts just before the final button removes the last excuse to wait. Therese removed the price from the homepage in November 2026, so whether it returns is her call.</li>
+  </ol>
+</div></section>
+
+<section id="color"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Color</div><h2>The colors visitors actually see</h2>
+  <p>Wix's theme settings still hold an older teal-and-sand palette. Almost every visible element overrides it with blues, black, gray and red.</p>
+  <p>Each row shows the color the way it is used on Wix, with a text sample, and next to it what we suggest. The test is contrast, meaning how readable text is on that color. The accessibility standard (WCAG AA) asks for 4.5 to 1 for ordinary text and 3 to 1 for large headings. Rows that fall short are marked in red.</p></div>
+  <div class="crows">
+    <div class="crow head"><span>Wix, in use</span><span>Used for</span><span>Suggested, in use</span></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#414141;color:#ffffff;">Body text</div><span class="hex">#414141</span></div></div><div class="cuse"><span><b>Charcoal.</b> Body text, footer, blog, legal pages.</span><span class="ratio">10.2 to 1 on white. Passes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#000000;color:#ffffff;">Headline</div><span class="hex">#000000</span></div></div><div class="cuse"><span><b>Black.</b> Homepage headlines, black bands, FAQ questions, quotes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#ffffff;color:#414141;">Card</div><span class="hex">#FFFFFF</span></div></div><div class="cuse"><span><b>White.</b> Text on bands, cards, the current menu tab.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#e8e6e6;color:#414141;">Footer text</div><span class="hex">#E8E6E6</span></div></div><div class="cuse"><span><b>Warm gray.</b> Header, footer, homepage hero, call-to-action bands.</span><span class="ratio">Charcoal text on it: 8.2 to 1.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#f4efeb;color:#414141;">Blog page</div><span class="hex">#F4EFEB</span></div></div><div class="cuse"><span><b>Cream.</b> FAQ, Endorsements and blog backgrounds, phone menu.</span><span class="ratio">Charcoal text on it: 8.9 to 1.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#f4efeb;color:#d8c7bd;">#mediation</div><span class="hex">#F4EFEB</span></div></div><div class="cuse"><span><b>Sand #D8C7BD as text.</b> Blog hashtags, on cream.</span><span class="ratio fail">1.4 to 1. Close to invisible.</span></div><div class="cell"><div class="tile" style="background:#f4efeb;color:#806b5c;">#mediation</div><span class="why">#806B5C text. 4.4 to 1, readable, and still a warm sand-brown. Keep #D8C7BD for the thin line under the header, where it is decoration, not text.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#0d63d1;color:#ffffff;">About Therese</div><span class="hex">#0D63D1</span></div></div><div class="cuse"><span><b>Nav blue.</b> Fill of the menu tabs.</span><span class="ratio">White label: 5.6 to 1. Passes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#2e92e5;color:#ffffff;">CLICK HERE</div><span class="hex">#2E92E5</span></div></div><div class="cuse"><span><b>Button blue.</b> Every pill button.</span><span class="ratio fail">White 14px label: 3.3 to 1. Too faint for text that small.</span></div><div class="cell"><div class="tile" style="background:#1a78c9;color:#ffffff;">CLICK HERE</div><span class="why">#1A78C9. 4.6 to 1. One shade deeper, so it reads as the same blue. The button is the most important thing on every page, so its label must be the easiest text to read.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#3d9be9;color:#ffffff;">What To Know</div><span class="hex">#3D9BE9</span></div></div><div class="cuse"><span><b>Band blue.</b> Homepage video band, stat pills, phone buttons.</span><span class="ratio fail">White 28px heading: 3.0 to 1, just under the minimum.</span></div><div class="cell"><div class="tile" style="background:#2c86d6;color:#ffffff;">What To Know</div><span class="why">#2C86D6. 3.8 to 1 with white headings. The black pull quote on this band already passes and can stay.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#1d2cf3;color:#ffffff;">Logo frame</div><span class="hex">#1D2CF3</span></div></div><div class="cuse"><span><b>Electric blue.</b> Logo frame, Contact image frame, Calendly link.</span><span class="ratio">As link text on white: 7.8 to 1. Passes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#4bbff0;color:#000000;">Case #2</div><span class="hex">#4BBFF0</span></div></div><div class="cuse"><span><b>Sky blue.</b> Case Study #2 panel.</span><span class="ratio">No visible difference from #4EC0F1.</span></div><div class="cell"><div class="tile" style="background:#4ec0f1;color:#000000;">Case #2</div><span class="why">#4EC0F1. Merge the two sky blues. Two colors nobody can tell apart are two values to keep in sync for no benefit.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#4ec0f1;color:#000000;">Endorsements</div><span class="hex">#4EC0F1</span></div></div><div class="cuse"><span><b>Sky blue.</b> Endorsements top band.</span><span class="ratio">No text sits directly on it.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#566fb8;color:#ffffff;">Periwinkle</div><span class="hex">#566FB8</span></div></div><div class="cuse"><span><b>Periwinkle.</b> Endorsements title and names, FAQ header band.</span><span class="ratio">32px names on cream: 4.2 to 1. Passes for large text.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#3e569e;color:#ffffff;">FAQ</div><span class="hex">#3E569E</span></div></div><div class="cuse"><span><b>Navy.</b> FAQ title.</span><span class="ratio">6.1 to 1 on cream. Passes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#ed4545;color:#ffffff;">CLICK HERE (hover)</div><span class="hex">#ED4545</span></div></div><div class="cuse"><span><b>Alert red.</b> Button hover; the calculator's cost heading; Contact urgent note.</span><span class="ratio fail">White label on the hovered button: 3.8 to 1.</span></div><div class="cell"><div class="tile" style="background:#d32f2f;color:#ffffff;">CLICK HERE (hover)</div><span class="why">#D32F2F, for the button hover only. 5.0 to 1. Large red headings on white already pass, so they keep #ED4545.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#8b0000;color:#ffffff;">My Calling</div><span class="hex">#8B0000</span></div></div><div class="cuse"><span><b>Dark red.</b> About and Case Studies headings.</span><span class="ratio">10.0 to 1 on white. Passes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#282626;color:#ffffff;">Where I Work</div><span class="hex">#282626</span></div></div><div class="cuse"><span><b>Near-black.</b> 3px divider bars, "Where I Work" box, step numbers.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#c7c7c7;color:#414141;">Case Studies</div><span class="hex">#C7C7C7</span></div></div><div class="cuse"><span><b>Light gray.</b> Case Studies page background.</span><span class="ratio">Charcoal text on it: 6.0 to 1.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#fafafa;color:#414141;">Contact</div><span class="hex">#FAFAFA</span></div></div><div class="cuse"><span><b>Off-white.</b> Contact page background.</span><span class="ratio">Indistinguishable from white.</span></div><div class="cell"><div class="tile" style="background:#ffffff;color:#414141;">Contact</div><span class="why">#FFFFFF. Plain white. Nobody can see the difference, so it is one less color to maintain.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#22495a;color:#f4efeb;">Menu</div><span class="hex">#22495A</span></div></div><div class="cuse"><span><b>Deep teal.</b> Phone menu text, card shadow tint.</span><span class="ratio">8.5 to 1 on cream. Passes.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+    <div class="crow"><div class="cuse"><div class="cell"><div class="tile" style="background:#0c4426;color:#ffffff;">Card border</div><span class="hex">#0C4426</span></div></div><div class="cuse"><span><b>Dark green.</b> 1px border on the "3 Reasons" cards.</span></div><div class="cell"><span class="keep-note">Keep as it is.</span></div></div>
+  </div>
+</div></section>
+
+<section id="backgrounds"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Backgrounds</div><h2>Every page has its own ground</h2>
+  <p>Backgrounds change by page and by band. Each strip below reads top to bottom of the page, left to right. Under ruling 1 the first build copies Wix; the suggested strips are optional.</p></div>
+  <div class="table-scroll"><table class="bgtable">
+    <thead><tr><th>Page</th><th>Wix</th><th>Suggested</th></tr></thead>
+    <tbody>
+      <tr><td><b>Header and footer</b></td><td><div class="strip"><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span>Warm gray, with a 1px sand line under the header.</span></td><td><div class="strip"><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span class="sugtxt">Keep.</span></td></tr>
+<tr><td><b>Home, top to bottom</b></td><td><div class="strip"><span style="background:#e8e6e6" title="#E8E6E6"></span><span style="background:#282626" title="#282626"></span><span style="background:#000000" title="#000000"></span><span style="background:#3d9be9" title="#3D9BE9"></span><span style="background:#b9d8f5" title="#B9D8F5"></span><span style="background:#000000" title="#000000"></span><span style="background:#ffffff" title="#FFFFFF"></span><span style="background:#f4efeb" title="#F4EFEB"></span></div><span>Gray hero; dark box; black calculator band; band blue video band; Blue Gradient image; black "3 Reasons" band; white Blueprint; cream closing band.</span></td><td><div class="strip"><span style="background:#e8e6e6" title="#E8E6E6"></span><span style="background:#282626" title="#282626"></span><span style="background:#000000" title="#000000"></span><span style="background:#2c86d6" title="#2C86D6"></span><span style="background:#b9d8f5" title="#B9D8F5"></span><span style="background:#000000" title="#000000"></span><span style="background:#ffffff" title="#FFFFFF"></span><span style="background:#f4efeb" title="#F4EFEB"></span></div><span class="sugtxt">Keep the sequence; only the video band deepens to #2C86D6 so its white headings are readable. Draw the gradient in code instead of an image file, which is sharper on high-resolution screens and loads faster.</span></td></tr>
+<tr><td><b>About</b></td><td><div class="strip"><span style="background:#b9d8f5" title="#B9D8F5"></span><span style="background:#dcdcdc" title="#DCDCDC"></span><span style="background:#ffffff" title="#FFFFFF"></span><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span>Gradient image over the hero, with the dune photo; gray gradient band behind the three columns.</span></td><td><div class="strip"><span style="background:#b9d8f5" title="#B9D8F5"></span><span style="background:#dcdcdc" title="#DCDCDC"></span><span style="background:#ffffff" title="#FFFFFF"></span><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span class="sugtxt">Keep the look, drawn in code. The overlap is fixed (ruling 3).</span></td></tr>
+<tr><td><b>Endorsements</b></td><td><div class="strip"><span style="background:#4ec0f1" title="#4EC0F1"></span><span style="background:#f4efeb" title="#F4EFEB"></span><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span>Sky-blue band; cream body; gray cards; gray closing band.</span></td><td><div class="strip"><span style="background:#4ec0f1" title="#4EC0F1"></span><span style="background:#f4efeb" title="#F4EFEB"></span><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span class="sugtxt">Keep.</span></td></tr>
+<tr><td><b>Case Studies</b></td><td><div class="strip"><span style="background:#414141" title="#414141"></span><span style="background:#c7c7c7" title="#C7C7C7"></span><span style="background:#4bbff0" title="#4BBFF0"></span><span style="background:#3d9be9" title="#3D9BE9"></span><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span>Charcoal band; light-gray body; two sky-blue and band-blue video panels; gray closing band.</span></td><td><div class="strip"><span style="background:#414141" title="#414141"></span><span style="background:#c7c7c7" title="#C7C7C7"></span><span style="background:#4ec0f1" title="#4EC0F1"></span><span style="background:#3d9be9" title="#3D9BE9"></span><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span class="sugtxt">Keep, with the two sky blues merged into #4EC0F1.</span></td></tr>
+<tr><td><b>FAQ</b></td><td><div class="strip"><span style="background:#f4efeb" title="#F4EFEB"></span><span style="background:#566fb8" title="#566FB8"></span><span style="background:#ffffff" title="#FFFFFF"></span><span style="background:#ffffff" title="#FFFFFF"></span></div><span>Cream page; periwinkle block holding a white title box; white question list; white closing band.</span></td><td><div class="strip"><span style="background:#f4efeb" title="#F4EFEB"></span><span style="background:#566fb8" title="#566FB8"></span><span style="background:#ffffff" title="#FFFFFF"></span><span style="background:#ffffff" title="#FFFFFF"></span></div><span class="sugtxt">Keep. The fine vertical-line texture behind the questions is redrawn in code.</span></td></tr>
+<tr><td><b>Blog and posts</b></td><td><div class="strip"><span style="background:#f4efeb" title="#F4EFEB"></span><span style="background:#ffffff" title="#FFFFFF"></span></div><span>Cream page with a white column.</span></td><td><div class="strip"><span style="background:#f4efeb" title="#F4EFEB"></span><span style="background:#ffffff" title="#FFFFFF"></span></div><span class="sugtxt">Keep.</span></td></tr>
+<tr><td><b>Contact</b></td><td><div class="strip"><span style="background:#fafafa" title="#FAFAFA"></span><span style="background:#ffffff" title="#FFFFFF"></span></div><span>Off-white page with a white column.</span></td><td><div class="strip"><span style="background:#ffffff" title="#FFFFFF"></span></div><span class="sugtxt">Plain white. The off-white is invisible, so it is one less color.</span></td></tr>
+<tr><td><b>Legal pages</b></td><td><div class="strip"><span style="background:#e8e6e6" title="#E8E6E6"></span></div><span>Warm gray, with 12px text.</span></td><td><div class="strip"><span style="background:#ffffff" title="#FFFFFF"></span></div><span class="sugtxt">White, with 16px text. These are long reads. Small text on gray tires the eye, and these pages are where a careful general counsel reads closely.</span></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<div class="band cream"><section id="type"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Type</div><h2>Arial does nearly everything</h2>
+  <p>Headlines and body text are plain Arial. Forum sets the menu and blog text, Caudex sets blog titles and endorser names, and Lulo Clean sets button labels. Each row shows the Wix style rendered at its real size, and next to it the suggested version with the reason for the change.</p></div>
+  <div class="specimens">
+    <div class="spec spec3 head"><span>Role</span><span>Wix, as visitors see it</span><span>Suggested, and why</span></div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Home headline</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:40px;font-weight:700;color:#000;line-height:normal">Is an unresolved, emotion-driven conflict putting valuable people at risk?</div><span class="specline">Arial 40px bold, black. Phone: 15px in Wix units, about 18px on screen.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:40px;font-weight:700;color:#000;line-height:1.15">Is an unresolved, emotion-driven conflict putting valuable people at risk?</div><span class="specline sugline">40px desktop, 28px phone. Line height 1.15.</span><span class="why">Tighter line spacing holds a three-line headline together as one thought. The phone size is roughly half again what Wix shows.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Big band heading</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:50px;font-weight:700;letter-spacing:.5px;color:#fff;background:#000;padding:8px 12px;line-height:normal">Over 1,100 Mediations. Mostly Hard Ones.</div><span class="specline">Arial 50px bold, 0.5px tracking, white on black.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:50px;font-weight:700;letter-spacing:.5px;color:#fff;background:#000;padding:8px 12px;line-height:1.1">Over 1,100 Mediations. Mostly Hard Ones.</div><span class="specline sugline">50px desktop, 32px phone.</span><span class="why">Desktop is unchanged. On a phone, 50px leaves about four words per line, so it drops to 32px.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Inner page heading</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:40px;line-height:56px;font-weight:700;color:#8b0000">My Calling</div><span class="specline">Arial 40px / 56px bold, dark red (About, Case Studies).</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:40px;line-height:1.3;font-weight:700;color:#8b0000">My Calling</div><span class="specline sugline">40px desktop, 30px phone. Line height 1.3.</span><span class="why">Same look. The 56px line spacing makes two-line headings fall apart; 1.3 keeps them together.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Pull quote</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:45px;line-height:63px;font-weight:700;font-style:italic;color:#000;background:#3d9be9;padding:6px 12px">It's never about what they say it's about.</div><span class="specline">Arial 45px / 63px bold italic, on band blue.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:45px;line-height:1.35;font-weight:700;font-style:italic;color:#000;background:#3d9be9;padding:6px 12px">It's never about what they say it's about.</div><span class="specline sugline">45px desktop, 28px phone. Line height 1.35.</span><span class="why">Desktop is nearly unchanged. Smaller on phones so the quote fits in a few lines instead of eight.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Hero bullet</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:12px;line-height:1.4;font-weight:700">Other team members taking sides . . . or checking out.</div><span class="specline">Arial 25px / 35px bold. Phone: 10px in Wix units, about 12px on screen.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:18px;line-height:1.4;font-weight:700">Other team members taking sides . . . or checking out.</div><span class="specline sugline">25px desktop, 18px phone. Shown here at the phone size.</span><span class="why">The Wix sample is shown at the phone size it really appears, about 12px. These three bullets are her sharpest description of the visitor's problem, and on a phone they are the hardest text to read. Decided under ruling 7.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Card title</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:20px;line-height:28px;font-weight:700;letter-spacing:.6px;color:#000">I'm Not An Attorney. (And That's A Good Thing)</div><span class="specline">Arial 20px / 28px bold, 0.6px tracking.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:20px;line-height:28px;font-weight:700;letter-spacing:.6px;color:#000">I'm Not An Attorney. (And That's A Good Thing)</div><span class="specline sugline">Keep. 19px on phones.</span><span class="why">Already readable and well proportioned.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Body, inner pages</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:18px;line-height:25.2px">You did everything right . . . And the conflict is still sitting there, bigger and angrier than it was in March.</div><span class="specline">Arial 18px / 25.2px, charcoal.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:18px;line-height:1.5">You did everything right . . . And the conflict is still sitting there, bigger and angrier than it was in March.</div><span class="specline sugline">18px desktop, 17px phone. Line height 1.5.</span><span class="why">A little more space between lines makes long paragraphs easier to follow, which matters on About and Case Studies, where the reading is longest.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Body, cards and steps</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:14px;line-height:19.6px">Our first conversation is a confidential conflict assessment. It is real work, with no pitch and no pressure.</div><span class="specline">Arial 16px / 22.4px; the Blueprint steps are 14px.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:16px;line-height:1.5">Our first conversation is a confidential conflict assessment. It is real work, with no pitch and no pressure.</div><span class="specline sugline">16px everywhere. Line height 1.5.</span><span class="why">The Wix sample is the 14px step text. The Blueprint explains what happens after she is hired, which is exactly what a careful buyer reads closely, so 14px is too small for it.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Menu label</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-nav);font-size:19px;letter-spacing:.95px;color:#0d63d1">About Therese · Endorsements · Case Studies</div><span class="specline">Forum 19px, 0.95px tracking.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-nav);font-size:19px;letter-spacing:.95px;color:#0d63d1">About Therese · Endorsements · Case Studies</div><span class="specline sugline">Keep.</span><span class="why">Distinctive and readable at this size.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Button label</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-button);font-weight:700;font-size:14px;letter-spacing:.08em;color:#fff;background:#2e92e5;padding:14px 22px;border-radius:100px;text-align:center">CLICK TO SEE YOUR NUMBERS</div><span class="specline">Lulo Clean 14px. Wix-only font; the closest free match is shown on the right.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-button);font-weight:700;font-size:13px;letter-spacing:.06em;color:#fff;background:#1a78c9;padding:14px 22px;border-radius:100px;text-align:center">CLICK TO SEE YOUR NUMBERS</div><span class="specline sugline">Syncopate Bold 13px, 0.06em tracking.</span><span class="why">Syncopate has the same wide capitals as Lulo but runs a little wider, so one pixel smaller fits the same pill (estimated). Shown on the suggested deeper blue. Decided under ruling 2.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Endorser name</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-blog);font-style:italic;font-size:32px;color:#566fb8">Kenneth Cloke</div><span class="specline">Caudex 32px italic, periwinkle.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-blog);font-style:italic;font-size:32px;color:#566fb8">Kenneth Cloke</div><span class="specline sugline">Keep. 26px on phones.</span><span class="why">Gives the endorsements a personal, signed feel.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Blog post title</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-blog);font-size:40px;line-height:56px">Why A $15,000 Team Retreat Failed Miserably</div><span class="specline">Caudex 40px / 56px.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-blog);font-size:40px;line-height:1.3">Why A $15,000 Team Retreat Failed Miserably</div><span class="specline sugline">40px desktop, 30px phone. Line height 1.3.</span><span class="why">Same reason as the inner headings: tighter spacing keeps a two-line title together.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Blog body</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-nav);font-size:18px;line-height:27px">KEEP IN MIND: A retreat is the icing, not the cake. Let's pick up the pieces together.</div><span class="specline">Forum 18px / 27px.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:18px;line-height:1.6">KEEP IN MIND: A retreat is the icing, not the cake. Let's pick up the pieces together.</div><span class="specline sugline">Arial 18px, line height 1.6.</span><span class="why">Forum is a decorative face with thin strokes; it suits the menu but tires the eye across a whole post. Plain Arial matches the rest of the site.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Footer</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:15px;line-height:18px">L. Therese White<br>10736 Jefferson Blvd, #363<br>Culver City, CA 90230</div><span class="specline">Arial 15px, rows 18px apart.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:15px;line-height:22px">L. Therese White<br>10736 Jefferson Blvd, #363<br>Culver City, CA 90230</div><span class="specline sugline">Arial 15px, rows 22px apart.</span><span class="why">The address and phone number are things people copy. A little space between rows makes each one easy to select.</span></div>
+    </div>
+    <div class="spec spec3">
+      <div class="lbl"><b>Legal text</b></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:12px;line-height:16.8px">When you request a conflict assessment, we collect your name, email address and the details you choose to share.</div><span class="specline">Arial 12px / 16.8px; headings 18px italic.</span></div>
+      <div class="cell"><div class="sample" style="font-family:var(--font-body);font-size:16px;line-height:1.6">When you request a conflict assessment, we collect your name, email address and the details you choose to share.</div><span class="specline sugline">16px, line height 1.6; headings 22px bold.</span><span class="why">12px is the smallest text on the site, on the pages a careful general counsel actually reads. Sample wording only.</span></div>
+    </div>
+  </div>
+  <p class="note">The site has about 90 distinct text styles across 12 pages; these are the ones a rebuild needs. One-off faces (Bree Thin Oblique for "One-Trick Pony," EB Garamond on the FAQ introduction, Poppins on phone buttons) are folded into Arial.</p>
+</div></section></div>
+
+<section id="buttons"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Buttons and links</div><h2>One blue pill, everywhere</h2>
+  <p>Every call to action is the same pill. It is a fixed 341 by 51 pixels, button blue, fully rounded, with no border or shadow. When you point at it, it fades to alert red over 0.4 seconds. Point at the buttons below to see it.</p></div>
+  <div class="demo">
+    <button class="pill" type="button" id="demo-pill-1">CLICK HERE</button>
+    <button class="pill" type="button" id="demo-pill-2">CLICK TO SEE YOUR NUMBERS</button>
+  </div>
+  <div class="two">
+    <figure><img class="shot" src="/stylebible/img/button-hover-0.png" width="381" height="91" alt="Live site: Click Here button in its red hover state"><figcaption>Live site, hover state. This is the real Lulo Clean lettering.</figcaption></figure>
+    <figure><img class="shot" src="/stylebible/img/button-hover-1.png" width="381" height="91" alt="Live site: Click To See Your Numbers button in red hover state"><figcaption>The calculator button opens calculator.theresewhite.com in a new tab.</figcaption></figure>
+  </div>
+  <div class="stack">
+    <h3>On phones</h3>
+    <div class="demo"><button class="pill mobile" type="button" id="demo-pill-m">CLICK HERE</button></div>
+    <p>The phone version is smaller (198 by 39 pixels), band blue, and has only slightly rounded corners (7px).</p>
+  </div>
+  <div class="stack">
+    <h3>Links</h3>
+    <p>Text links are underlined and keep the color of the text around them. There is no separate link color. There are two exceptions: the Contact page's "Schedule Your Assessment" link is Forum 30px in electric blue and opens Calendly, and the urgent note below it is 20px bold alert red.</p>
+    <p><a href="https://calendly.com/therese-theresewhite/30min" style="font-family:var(--font-nav);font-size:30px;color:#1d2cf3">Schedule Your Assessment</a></p>
+  </div>
+</div></section>
+
+<div class="band"><section id="header"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Header and menu</div><h2>A framed logo and six blue tabs</h2>
+  <p>The header is 85 pixels tall, warm gray, with a 1px sand line under it. It stays pinned to the top while you scroll. The logo has a 3px electric-blue frame and a drop shadow, and it is taller than the header, so it hangs about 20 pixels below it. That overhang is the site's signature.</p></div>
+  <figure><img class="shot" src="/stylebible/img/nav-hover-0.png" width="1440" height="130" alt="Live site header with the logo and six menu tabs, About Therese shown as current"><figcaption>Live site, desktop. "About Therese" is the current page, so its colors are reversed.</figcaption></figure>
+  <div class="stack">
+    <h3>Menu tabs</h3>
+    <p>There are six separate rectangles with square corners, 43 pixels tall and about 8 pixels apart. Each is nav blue with a 1px white border and a white Forum label. The current page and the one under the pointer reverse to white with blue text and a blue border. There is no Home tab; the logo takes you home.</p>
+    <div class="demo" style="justify-content:flex-start">
+      <nav class="navdemo" aria-label="Menu recreation">
+        <a href="#header" aria-current="page">About Therese</a><a href="#header">Endorsements</a><a href="#header">Case Studies</a><a href="#header">FAQ</a><a href="#header">Blog</a><a href="#header">Contact</a>
+      </nav>
+    </div>
+  </div>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Menu label</th><th>Web address (keep exactly)</th><th>Live tab width</th></tr></thead>
+    <tbody>
+      <tr><td>About Therese</td><td><code>/about-therese</code></td><td class="num">176px</td></tr>
+      <tr><td>Endorsements</td><td><code>/team-1-1</code></td><td class="num">173px</td></tr>
+      <tr><td>Case Studies</td><td><code>/case-studies</code></td><td class="num">162px</td></tr>
+      <tr><td>FAQ</td><td><code>/services-3</code></td><td class="num">87px</td></tr>
+      <tr><td>Blog</td><td><code>/blog</code></td><td class="num">89px</td></tr>
+      <tr><td>Contact</td><td><code>/contact</code></td><td class="num">119px</td></tr>
+    </tbody>
+  </table></div>
+  <div class="two">
+    <figure><img class="shot" src="/stylebible/img/mobile-header-closed.png" width="390" height="300" alt="Live site phone header with logo and menu icon"><figcaption>Phone header: 124px tall, logo on the left, three-line menu icon on the right. It also stays pinned.</figcaption></figure>
+    <figure><img class="shot" src="/stylebible/img/mobile-menu-open.png" width="390" height="843" alt="Live site phone menu open, full screen cream with teal links"><figcaption>Phone menu: full-screen cream, Arial 21px deep-teal links in 65px rows, and an extra "Home" item. These are the old theme colors, not the blues.</figcaption></figure>
+  </div>
+</div></section></div>
+
+<section id="footer"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Footer</div><h2>Identical on every page</h2>
+  <p>The footer is warm gray, Arial 15px charcoal, with rows 18 pixels apart. Contact details sit on the left and legal links on the right. On phones the two columns stack.</p></div>
+  <div class="footdemo">
+    <div><span>L. Therese White</span><span>Employment Mediator · Workplace Conflict Coach</span><span>10736 Jefferson Blvd, #363</span><span>Culver City, CA 90230</span><span><u>Therese@ThereseWhite.com</u></span><span>323-291-4813</span><span>&nbsp;</span><span>© 2026 L. Therese White</span></div>
+    <div class="right"><span>Legal</span><span><u>Privacy Policy</u></span><span><u>Terms of Use</u></span><span><u>Cookie Preferences</u></span><span><u>Accessibility</u></span></div>
+  </div>
+  <div class="stack">
+    <h3>The band above the footer</h3>
+    <p>Most pages end with a band that reads "Schedule Your / Confidential Conflict Assessment" above a "Click Here" pill. Its background changes by page: cream on Home, warm gray on About, Case Studies and Endorsements, and white on FAQ. Contact, Blog, blog posts and the legal pages have no band.</p>
+    <div class="demo" style="flex-direction:column;background:var(--cream)">
+      <div style="font-size:24px;font-weight:700;text-align:center">Schedule Your<br>Confidential Conflict Assessment</div>
+      <button class="pill" type="button" id="demo-pill-band">CLICK HERE</button>
+    </div>
+  </div>
+</div></section>
+
+<div class="band cream"><section id="layout"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Layout</div><h2>A 980-pixel column with full-width bands</h2>
+  <p>Content sits in a centered 980-pixel column. Background colors run edge to edge. Wix places every element at a fixed position, so there is no spacing system to copy. The measured gaps work out to roughly 40 to 60 pixels above a band's content and 50 to 70 below, though the site is not consistent.</p></div>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Pattern</th><th>Where</th><th>Measurements</th></tr></thead>
+    <tbody>
+      <tr><td>Three text columns</td><td>About</td><td>About 290px each</td></tr>
+      <tr><td>Three cards</td><td>Home, "3 Very Good Reasons"</td><td>325 × 590px each</td></tr>
+      <tr><td>Four steps</td><td>Home, "My Working Peace Blueprint"</td><td>Numbers #1–#4 in Arial 20px bold</td></tr>
+      <tr><td>Six logo tiles, 2 columns</td><td>Home, "Panel Memberships"</td><td>Framed, 2px radius, drop shadow</td></tr>
+      <tr><td>2 × 2 cards</td><td>Endorsements</td><td>365px photos, gray cards at 80% opacity</td></tr>
+      <tr><td>Text left, image right</td><td>Contact</td><td>Image in a 4px electric-blue frame</td></tr>
+      <tr><td>Divider bar</td><td>Throughout</td><td>3px near-black, 222–284px wide, centered. Periwinkle on FAQ.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="two">
+    <div class="stack"><h3>Divider</h3><div class="divider" aria-hidden="true"></div></div>
+    <div class="stack"><h3>"3 Reasons" card</h3>
+      <div class="card3"><h4>Much More Than A "One-Trick Pony"</h4><p>White, a 1px dark-green border, square corners, and a soft teal-tinted shadow beneath.</p></div>
+    </div>
+  </div>
+</div></section></div>
+
+<section id="images"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Images</div><h2>Real photographs in rectangles</h2>
+  <p>Photos are cropped as plain rectangles. The only circle on the site is the small author photo on blog posts. Two images get the electric-blue frame with a drop shadow: the logo and the Contact chalkboard. Logo tiles and case-study panels use Wix's framed look with a 2px radius and a shadow.</p></div>
+  <div class="two">
+    <figure><img class="shot" src="/stylebible/img/home-first-screen.jpg" width="1440" height="900" alt="Live homepage first screen, November 20, 2026: headline, one sentence and two stat pills on the left, portrait in a red jacket on the right" loading="lazy"><figcaption>The homepage first screen. A cut-out portrait sits on warm gray.</figcaption></figure>
+    <figure><img class="shot" src="/stylebible/img/home-mobile.jpg" width="390" height="843" alt="Live homepage first screen on a phone" loading="lazy" style="max-height:420px;width:auto;margin:0 auto"><figcaption>The same screen on a phone. Note the very small bullet text.</figcaption></figure>
+  </div>
+  <ul class="stack" style="padding-left:20px;margin:0">
+    <li>Homepage: a cut-out portrait PNG (red jacket), an AI-avatar video introduced with "FULL DISCLOSURE: Yes, it's my AI avatar…", and six panel logos saved as screenshots.</li>
+    <li>About: a lifestyle photo with her dog, a sand-dune photo, and the SCMA award.</li>
+    <li>Endorsements: headshots, plus a silhouette for the anonymous "Recent Client."</li>
+    <li>Case Studies #2 and #4: embedded videos with a 25% black tint and a play button.</li>
+  </ul>
+  <p class="note">The original image files are on Wix's servers. Their full addresses are in the raw measurements, and the rebuild should download the originals rather than the resized copies.</p>
+</div></section>
+
+<div class="band"><section id="pages"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Page by page</div><h2>What each page contains, top to bottom</h2>
+  <p>Every page has the header first and the footer last; the lists below cover what comes between. Each preview shows the top of the live desktop page.</p></div>
+  <div class="pages">
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-home.jpg" alt="Live homepage" loading="lazy"></div><div class="body"><h3>Home <code>/</code></h3><ol><li>Gray hero: short line, headline, one sentence, stat pills, button, portrait</li><li>Blue band: pull quote and AI video</li><li>Gray calculator section</li><li>Blue "What To Know Before We Talk"</li><li>Gray free-guide section with the book cover</li><li>Blue "3 Very Good Reasons," three columns</li><li>Gray Panel Memberships, six logos</li><li>Blue "My Working Peace Blueprint," four steps</li><li>Gray call-to-action band</li></ol><p class="note">Updated to the live page of November 20, 2026. Therese rewrote the opening, removed "Where I Work . . ." and the $5,000 price, added the free guide and reordered the sections after October 18.</p></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-about-therese.jpg" alt="Live About page" loading="lazy"></div><div class="body"><h3>About <code>/about-therese</code></h3><ol><li>Hero: dune photo, red title, award, dog photo (overlap defect)</li><li>My Calling · What I Believe · How I Work</li><li>"My Services," three columns</li><li>"My Record" with credentials lists</li><li>Gray call-to-action band</li></ol></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-team-1-1.jpg" alt="Live Endorsements page" loading="lazy"></div><div class="body"><h3>Endorsements <code>/team-1-1</code></h3><ol><li>Sky-blue band with white rounded intro box</li><li>Cream body, 2 × 2 cards: Gottlieb-Clark, Goldsmith, Cloke, Recent Client</li><li>Gray call-to-action band</li></ol></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-case-studies.jpg" alt="Live Case Studies page" loading="lazy"></div><div class="body"><h3>Case Studies <code>/case-studies</code></h3><ol><li>Charcoal band: title and disclaimer</li><li>Five studies on light gray. Text-only (#1, #3, #5) alternate with blue video panels (#2, #4)</li><li>Gray call-to-action band</li></ol><p class="note">"Click Here To Continue" links lead to three more pages: /case-study-extension, /finding-came-back and /the-medical-leave.</p></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-services-3.jpg" alt="Live FAQ page" loading="lazy"></div><div class="body"><h3>FAQ <code>/services-3</code></h3><ol><li>Periwinkle block with white title box</li><li>Twelve questions that open and close</li><li>White call-to-action band</li></ol></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-contact.jpg" alt="Live Contact page" loading="lazy"></div><div class="body"><h3>Contact <code>/contact</code></h3><ol><li>Title and reassurance lines</li><li>Five bullets beside the framed chalkboard</li><li>Calendly link and red urgent note</li></ol><p class="note">No form, and no call-to-action band.</p></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-blog.jpg" alt="Live blog list" loading="lazy"></div><div class="body"><h3>Blog <code>/blog</code></h3><ol><li>Cream page, white column, "Therese's Triple Newsletter Archive" link</li><li>Ten post cards: avatar, date, Caudex title, excerpt, view count</li></ol></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-post-triple-take.jpg" alt="Live blog post" loading="lazy"></div><div class="body"><h3>Blog post <code>/post/…</code></h3><ol><li>Caudex 40px title, "Updated" date</li><li>Forum body with "TAKE #1 / #2 / #3" lead-ins</li><li>Share icons, three recent posts, comments</li></ol></div></div>
+    <div class="page-card"><div class="thumb"><img src="/stylebible/img/page-privacy-policy.jpg" alt="Live Privacy Policy page" loading="lazy"></div><div class="body"><h3>Legal pages</h3><ol><li>Privacy Policy, Terms of Use, Accessibility and Cookie Preferences share one plain template: warm gray, 18px headings, 12px text</li></ol><p class="note">Cookie Preferences is a written policy, not a settings control.</p></div></div>
+  </div>
+  <p class="note">The Wix sitemap also lists pages outside the menu: the newsletter archive and "Triple Take Tuesdays" issue pages, /cost-of-concflict-calculator (misspelled on Wix), /challenges, /book-online, /frommeltdowntoresolution, /general-8 and /newsletterontheway. Each still needs a decision: rebuild it, or point its address at a related page.</p>
+</div></section></div>
+
+<section id="voice"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Voice</div><h2>First person, plain, and a little blunt</h2>
+  <p>Therese writes in the first person, in short sentences and fragments. Pauses are spaced dots (" . . . "). She uses quotation marks for emphasis and Title Case for headings. She repeatedly promises restraint: no pitch, no pressure.</p></div>
+  <div class="quotes">
+    <blockquote>I enable the conversations that resolve those conflicts. Then I stay until they hold.</blockquote>
+    <blockquote>The investigation ended. And nothing changed.</blockquote>
+    <blockquote>Your biggest expense is the conversation nobody knows how to have.</blockquote>
+    <blockquote>I don't referee it. And I don't smooth it over. I guide it.</blockquote>
+    <blockquote>Emotions aren't blocking the resolution. They're the roadmap to it.</blockquote>
+    <blockquote>Clear is kind. Unclear is unkind.</blockquote>
+    <blockquote>I answer my own phone and read my own email. Say it's urgent and I'll treat it that way.</blockquote>
+    <blockquote>Our first conversation . . . a confidential conflict assessment . . . is "real work" . . . no pitch, no pressure.</blockquote>
+  </div>
+  <p class="note">Facts she states on the site: practicing since 1992; over 1,100 mediations; based in Los Angeles; basic pricing starts at $5,000 (removed from the homepage in November 2026).</p>
+</div></section>
+
+<div class="band cream"><section id="rebuild"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Rebuild gaps</div><h2>Where the rebuild differs today</h2>
+  <p>This compares the guide with the Wix look already built for calculator.theresewhite.com, in <code>src/app/globals.css</code> (the <code>.lp-wix</code> section) and <code>src/content/site.ts</code>. The menu labels, menu addresses, footer text and core colors already match exactly.</p></div>
+  <div class="diff">
+    <div><span class="hd">Live site</span><span class="hd">Rebuild today</span></div>
+    <div><span>Buttons turn red on hover over 0.4 seconds.</span><span>Buttons turn darker blue.</span></div>
+    <div><span>The menu and blog use Forum; blog titles and names use Caudex.</span><span>A code comment says "no serif anywhere." That is wrong.</span></div>
+    <div><span>Button labels: Lulo 14px, normal spacing, fixed 341 × 51 pill.</span><span>Arial bold capitals with wide spacing, and a flexible size.</span></div>
+    <div><span>Big headlines have normal line spacing and slightly wide letter spacing.</span><span>Tighter letter spacing and line spacing.</span></div>
+    <div><span>Heading colors vary by page.</span><span>One black for all headings.</span></div>
+    <div><span>Menu: separate blue rectangles, reversed when current.</span><span>Needs checking against the recreation in the Header chapter.</span></div>
+    <div><span>Header: pinned, 85px, with the framed logo hanging below it.</span><span>Needs checking.</span></div>
+    <div><span>Phone menu: full-screen cream with teal links and a Home item.</span><span>Not built.</span></div>
+    <div><span>Page backgrounds vary: gray, white, cream, light gray, off-white.</span><span>The name <code>--cream</code> means #E8E6E6 in one place and #F4EFEB in another. One name for two colors invites mistakes.</span></div>
+    <div><span>No such colors.</span><span>Five colors in the rebuild (<code>--muted</code>, <code>--rule</code>, <code>--band-muted</code>, <code>--band-rule</code>, <code>--accent-line</code>) do not appear on the live site, even though the comment says they were read from it.</span></div>
+    <div><span>Logo alt text is a filename, "Therese High Res Logo.png."</span><span>Descriptive alt text. Keep the rebuild's version.</span></div>
+  </div>
+  <div class="stack">
+    <h3>What could not be measured</h3>
+    <ul class="stack" style="padding-left:20px;margin:0">
+      <li>No cookie banner appeared in any session, so there was nothing to measure. It may appear only in some regions.</li>
+      <li>How text links look under the pointer, and how an opened FAQ answer looks.</li>
+      <li>The videos were not played; only their still images were recorded.</li>
+      <li>The stat-pill sizes are estimated from a screenshot.</li>
+    </ul>
+  </div>
+</div></section></div>
+<section id="side-by-side"><div class="wrap stack-lg">
+  <div class="stack"><div class="eyebrow">Side by side</div><h2>Wix today, next to our suggestions</h2>
+  <p>The first two pairs compare Wix with the Recommended system for phase two. The rest compare Wix with the smaller fixes suggested inside the Wix look.</p>
+  <p class="lede"><b>Full homepage sample, three ways:</b> the Wix homepage today; the same words, in the same order, redrawn in the Recommended system; and a third version with proposed new words and a modern layout. All three are shown side by side at desktop and phone sizes, with the target buyer and the reasoning for each redesign above them: <a href="https://theresewhite.bahtzang.com/stylebible/compare/" style="color:var(--sug)">theresewhite.bahtzang.com/stylebible/compare/</a></p>
+  <p>The new words in the third version are a proposal for Therese and Bill, not approved copy. Every fact in them comes from her current site.</p></div>
+  <div class="cmp">
+    <div class="cmp-row"><h3>Header: Wix today, next to the Recommended system</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--gray);justify-items:start"><img src="/stylebible/img/nav-hover-0.png" width="1440" height="130" alt="Wix header with framed logo and six blue tabs"></div></div>
+        <div class="pane sug"><div class="tag">Recommended</div><div class="stage" style="padding:0;align-content:stretch"><div class="rec-header"><img src="/stylebible/img/logo.png" width="161" height="63" alt="L. Therese White logo"><nav aria-label="Recommended menu, comparison"><a href="#side-by-side" aria-current="page">About</a><a href="#side-by-side">Case Studies</a><a href="#side-by-side">FAQ</a><a href="#side-by-side">Blog</a></nav><button class="rec-btn small" type="button" id="cmp-rec-head">Book an assessment</button></div></div></div>
+      </div></div>
+
+    <div class="cmp-row"><h3>Homepage opening: Wix today, next to the Recommended system</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--gray);justify-items:start;align-content:start"><div style="font-size:26px;font-weight:700;color:#000;line-height:1.15">Is an unresolved, emotion-driven conflict putting valuable people, productivity, and your peace of mind at risk?</div><div style="font-size:16px;font-weight:700;line-height:1.4">Two "Core Contributors" who can't be in the same room.<br>Other team members taking sides . . . or checking out.<br>A conflict your internal processes can't fix.</div><div style="display:flex;gap:8px;flex-wrap:wrap"><span style="background:#3d9be9;color:#fff;font-weight:700;padding:8px 12px;border-radius:12px">30+ Years Experience</span><span style="background:#3d9be9;color:#fff;font-weight:700;padding:8px 12px;border-radius:12px">1,100+ Mediations</span></div><div style="font-weight:700">Schedule Your Confidential Conflict Assessment</div><button class="pill" type="button" id="cmp-hero-wix" style="width:240px">CLICK HERE</button></div></div>
+        <div class="pane sug"><div class="tag">Recommended</div><div class="stage" style="background:#fff;justify-items:start;align-content:start;font-family:var(--rec-sans)"><div style="font-family:var(--rec-serif);font-weight:600;font-size:32px;line-height:1.15;color:#2b2b2b">When two people you can't afford to lose can't work together.</div><div style="font-size:18px;line-height:1.5">I enable the conversations that resolve those conflicts. Then I stay until they hold.</div><button class="rec-btn" type="button" id="cmp-hero-rec">Book a confidential assessment</button><div style="font-size:15px;color:#414141">Free, confidential, no pitch. Basic pricing starts at $5,000.</div><div style="display:flex;gap:18px;flex-wrap:wrap;font-size:15px;font-weight:700;color:#2b2b2b;border-top:1px solid #e3dad3;padding-top:12px;width:100%"><span>30+ years</span><span>1,100+ mediations</span><span>EEOC · AAA · LA County panels</span></div></div></div>
+      </div>
+      <p class="note">The recommended headline is a draft for discussion, written from her own copy. Final wording is Therese's.</p></div>
+
+
+    <div class="cmp-row"><h3>The pill button</h3><p>Point at each one. The suggestion deepens both blues and the red just enough for the white label to pass the readability standard.</p>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--gray)"><button class="pill" type="button" id="cmp-pill-wix">CLICK HERE</button><span class="note">#2E92E5, hover #ED4545. Label contrast 3.3 and 3.8 to 1.</span></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="background:var(--gray)"><button class="pill sugg" type="button" id="cmp-pill-sug">CLICK HERE</button><span class="note">#1A78C9, hover #D32F2F. Label contrast 4.6 and 5.0 to 1.</span></div></div>
+      </div></div>
+
+    <div class="cmp-row"><h3>Homepage bullets on a phone</h3><p>Ruling 7 already raises these. The left pane shows the size a visitor sees on Wix today.</p>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--gray);justify-items:start"><div style="font-size:12px;line-height:1.4;font-weight:700;max-width:320px">Two "Core Contributors" who can't be in the same room.<br>Other team members taking sides . . . or checking out.<br>A conflict your internal processes can't fix.</div></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="background:var(--gray);justify-items:start"><div style="font-size:18px;line-height:1.4;font-weight:700;max-width:320px">Two "Core Contributors" who can't be in the same room.<br>Other team members taking sides . . . or checking out.<br>A conflict your internal processes can't fix.</div></div></div>
+      </div></div>
+
+    <div class="cmp-row"><h3>White headings on the blue band</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:#3d9be9"><div style="font-size:28px;line-height:1.4;font-weight:700;color:#fff;text-align:center">What To Know Before We Talk</div><span style="font-size:13px;color:#fff">#3D9BE9. 3.0 to 1.</span></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="background:#2c86d6"><div style="font-size:28px;line-height:1.4;font-weight:700;color:#fff;text-align:center">What To Know Before We Talk</div><span style="font-size:13px;color:#fff">#2C86D6. 3.8 to 1.</span></div></div>
+      </div></div>
+
+    <div class="cmp-row"><h3>Blog hashtags</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--cream)"><div style="font-family:var(--font-nav);font-size:18px;font-weight:700;color:#d8c7bd">#workplaceconflict #mediation #HR</div><span class="note">#D8C7BD. 1.4 to 1.</span></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="background:var(--cream)"><div style="font-family:var(--font-nav);font-size:18px;font-weight:700;color:#806b5c">#workplaceconflict #mediation #HR</div><span class="note">#806B5C. 4.4 to 1.</span></div></div>
+      </div></div>
+
+    <div class="cmp-row"><h3>Legal pages</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--gray);justify-items:start"><div style="font-size:18px;font-style:italic">Information We Collect</div><p style="font-size:12px;line-height:16.8px">When you request a conflict assessment, we collect your name, email address, organization and the details you choose to share, so that Therese can respond to your request.</p></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="background:var(--white);justify-items:start"><div style="font-size:22px;font-weight:700;color:#000">Information We Collect</div><p style="font-size:16px;line-height:1.6">When you request a conflict assessment, we collect your name, email address, organization and the details you choose to share, so that Therese can respond to your request.</p></div></div>
+      </div>
+      <p class="note">Sample wording for illustration only. The real policy text comes from the rebuild's <code>src/content/legal.ts</code>.</p></div>
+
+    <div class="cmp-row"><h3>Footer spacing</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="background:var(--gray);justify-items:start"><div style="font-size:15px;line-height:18px">L. Therese White<br>Employment Mediator · Workplace Conflict Coach<br>10736 Jefferson Blvd, #363<br>Culver City, CA 90230</div><span class="note">Rows 18px apart.</span></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="background:var(--gray);justify-items:start"><div style="font-size:15px;line-height:22px">L. Therese White<br>Employment Mediator · Workplace Conflict Coach<br>10736 Jefferson Blvd, #363<br>Culver City, CA 90230</div><span class="note">Rows 22px apart.</span></div></div>
+      </div></div>
+
+    <div class="cmp-row"><h3>Colors merged or simplified</h3>
+      <div class="cmp-pair">
+        <div class="pane"><div class="tag">Wix today</div><div class="stage" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px"><span class="cchip"><span class="c" style="background:#4bbff0"></span><span class="hex">#4BBFF0</span></span><span class="cchip"><span class="c" style="background:#4ec0f1"></span><span class="hex">#4EC0F1</span></span><span class="cchip"><span class="c" style="background:#fafafa"></span><span class="hex">#FAFAFA</span></span></div></div>
+        <div class="pane sug"><div class="tag">Suggested</div><div class="stage" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px"><span class="cchip"><span class="c" style="background:#4ec0f1"></span><span class="hex">#4EC0F1</span></span><span class="cchip"><span class="c" style="background:#ffffff"></span><span class="hex">#FFFFFF</span></span></div></div>
+      </div></div>
+
+  </div>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap" style="padding-block:32px;font-size:14px;color:var(--muted)">
+  Measured from www.theresewhite.com on October 16, 2026, in a desktop browser 1,440 pixels wide and a phone view 390 pixels wide. Source of this page: <code>docs/style-bible/index.html</code> in the theresewhite.com project.
+</div></footer>
+14:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+16:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+8:["$","$1","c",{"children":[["$","div",null,{"className":"lp-lock","dangerouslySetInnerHTML":{"__html":"$d"}}],null,"$Le"]}]
+9:["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$12",null,{"name":"Next.Metadata","children":"$L13"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0ky2cjo91o9-p.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","$L14",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+13:[["$","title","0",{"children":"Style Bible — L. Therese White"}],["$","meta","1",{"name":"description","content":"The theresewhite.com design, measured from the live Wix site, with a red-team review and a simplified system for phase two."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://white.pasadenaworks.com/stylebible/"}],["$","meta","4",{"property":"og:title","content":"Style Bible"}],["$","meta","5",{"property":"og:description","content":"The theresewhite.com design, measured from the live Wix site, with a red-team review and a simplified system for phase two."}],["$","meta","6",{"property":"og:url","content":"https://white.pasadenaworks.com/stylebible/"}],["$","meta","7",{"property":"og:site_name","content":"L. Therese White"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://white.pasadenaworks.com/og.png"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Style Bible"}],["$","meta","13",{"name":"twitter:description","content":"The theresewhite.com design, measured from the live Wix site, with a red-team review and a simplified system for phase two."}],["$","meta","14",{"name":"twitter:image","content":"https://white.pasadenaworks.com/og.png"}],["$","link","15",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L16","16",{}]]
+15:null
